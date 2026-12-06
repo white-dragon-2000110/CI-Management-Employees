@@ -12,10 +12,9 @@ class Employees extends CI_Controller {
         $this->load->model('Employee_model');
         
         // Check if user is logged in
-        // Temporarily disabled for testing
-        // if (!$this->session->userdata('logged_in')) {
-        //     redirect('login');
-        // }
+        if (!$this->session->userdata('logged_in')) {
+            redirect('login');
+        }
     }
     
     public function index() {
